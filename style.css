@@ -3,7 +3,7 @@ fieldset{border:1px solid #78694e;border-radius:8px;margin:16px 0;display:flex;g
 
 .initial-bond{align-self:center;padding:8px 16px;border-left:1px solid #78694e;color:#e4c995}.initial-bond strong{font-size:24px;margin-left:8px}#fakeToggle{align-self:center}#fakeToggle[aria-pressed="true"]{background:#78694e;color:white}.muted{color:#aab5c7;font-size:13px}
 
-.servant-identity{display:flex;gap:16px;flex-wrap:wrap;align-items:end}.servant-identity label{flex:1;min-width:180px}.servant-identity input,.servant-identity select{display:block;width:100%;margin-top:6px}.watcher-option,#servantClass.is-watcher{color:#ff626b}.watcher-warning{color:#ff626b;background:#26151e;border:1px solid #8b3038;border-radius:6px;padding:16px;text-align:center;font-weight:700;letter-spacing:.04em}
+.servant-identity{display:flex;gap:16px;flex-wrap:wrap;align-items:end}.servant-identity label{flex:1;min-width:180px}.servant-identity input,.servant-identity select{display:block;width:100%;margin-top:6px}#servantClass option,#servantClass optgroup{color:#e8edf5;background:#202a3a}#servantClass option.watcher-option,#servantClass.is-watcher{color:#ff626b}.watcher-warning{color:#ff626b;background:#26151e;border:1px solid #8b3038;border-radius:6px;padding:16px;text-align:center;font-weight:700;letter-spacing:.04em}
 
 .watcher-rank{color:#ff626b;font-weight:700}
 
