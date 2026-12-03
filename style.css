@@ -12,3 +12,5 @@ fieldset{border:1px solid #78694e;border-radius:8px;margin:16px 0;display:flex;g
 .skill-card h3{margin:0 0 8px}.skill-card p{margin:8px 0;line-height:1.65}#skillSearch{width:min(100%,420px)}#database .entry button{width:100%;text-align:left}
 
 body{background:#101622 url('night-city.webp') center center/cover fixed no-repeat}body::before{content:"";position:fixed;inset:0;background:rgba(5,8,15,.58);z-index:-1;pointer-events:none}body{isolation:isolate}header,main,footer{position:relative} .skill-filters{display:flex;flex-wrap:wrap;gap:8px 16px}.skill-filters label{margin:4px 0}.skill-filters select{display:block;margin-top:5px;max-width:100%}.entry,.result{background:rgba(19,25,36,.94)}
+
+.sheet-slot textarea{font:inherit;color:inherit;background:#202b3d;border:1px solid #78694e;border-radius:6px;padding:10px;width:100%;min-width:0;resize:vertical}
